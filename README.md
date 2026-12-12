@@ -1,6 +1,6 @@
 # Olá! Sou a Jéssica Sobreira 👋
 
-Jornalista em transição para o desenvolvimento de software. 
+Desenvolvedora Full Stack Júnior | React | Python | TypeScript | SQL 
 
 
 ---
